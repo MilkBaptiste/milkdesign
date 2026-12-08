@@ -1,0 +1,494 @@
+{
+  "axes": {
+    "paper": [
+      "light-cool",
+      "light-warm",
+      "light-neutral",
+      "mid-tone",
+      "dark-neutral",
+      "dark-tinted",
+      "soaked"
+    ],
+    "display": [
+      "friendly-sans",
+      "plain-grotesque",
+      "circle-sans",
+      "narrow-sans",
+      "extended-sans",
+      "soft-sans",
+      "slab-serif",
+      "transitional-serif",
+      "high-contrast-serif",
+      "mono",
+      "script-accent"
+    ],
+    "body": [
+      "humanist-sans",
+      "geometric-sans",
+      "rounded-sans",
+      "neo-grotesque",
+      "system-sans",
+      "transitional-serif",
+      "oldstyle-serif",
+      "slab-text",
+      "mono-text"
+    ],
+    "accent": [
+      "warm-red",
+      "orange-amber",
+      "yellow",
+      "green",
+      "teal",
+      "blue",
+      "deep-violet",
+      "magenta",
+      "neutral-only",
+      "brand-locked"
+    ],
+    "hero": [
+      "work-photo-bleed",
+      "photo-stack",
+      "type-poster",
+      "signature-object",
+      "diagram",
+      "price-lead",
+      "proof-lead",
+      "form-lead",
+      "map-lead",
+      "texture-field"
+    ],
+    "nav": [
+      "top-links-quiet",
+      "phone-strip",
+      "bottom-dock",
+      "side-rail",
+      "index-row",
+      "centered-mark",
+      "menu-sheet",
+      "no-nav",
+      "logo-links-button"
+    ],
+    "cta": [
+      "number-as-button",
+      "signature-action",
+      "inline-form",
+      "split-choice",
+      "text-link-arrow",
+      "sticky-bar",
+      "block-button",
+      "button-or-call"
+    ],
+    "headingAlign": [
+      "left-ragged",
+      "centered",
+      "hanging-margin",
+      "offset-indent",
+      "numbered",
+      "run-in"
+    ],
+    "width": [
+      "narrow-column",
+      "standard-container",
+      "full-bleed-bands",
+      "offset-grid",
+      "mixed-measure"
+    ],
+    "rhythm": [
+      "steady",
+      "alternating",
+      "crescendo",
+      "broken",
+      "editorial"
+    ],
+    "close": [
+      "big-action",
+      "contact-sheet",
+      "map-close",
+      "last-proof",
+      "quiet-footer"
+    ],
+    "sequence": [
+      "lead-and-list",
+      "gallery-run",
+      "fact-table",
+      "process-line",
+      "comparison",
+      "real-quote",
+      "map-and-towns",
+      "before-after",
+      "form-panel",
+      "big-line",
+      "price-set",
+      "strip"
+    ]
+  },
+  "axisClass": {
+    "paint": [
+      "paper",
+      "display",
+      "body",
+      "accent"
+    ],
+    "skeleton": [
+      "hero",
+      "nav",
+      "cta",
+      "headingAlign",
+      "width",
+      "rhythm",
+      "close",
+      "sequence"
+    ]
+  },
+  "generic": {
+    "hero": [
+      "split-even",
+      "fact-sheet"
+    ],
+    "nav": [
+      "logo-links-button"
+    ],
+    "cta": [
+      "button-or-call"
+    ],
+    "body": [
+      "neo-grotesque",
+      "system-sans"
+    ],
+    "headingAlign": [
+      "left-ragged"
+    ],
+    "width": [
+      "standard-container"
+    ],
+    "rhythm": [
+      "alternating"
+    ],
+    "close": [
+      "big-action"
+    ]
+  },
+  "limits": {
+    "maxSharedAll": 5,
+    "maxSharedSkeleton": 3,
+    "maxSharedSkeletonSameGroup": 2,
+    "mustDifferSameGroup": [
+      "hero",
+      "nav",
+      "cta"
+    ],
+    "maxGeneric": 2,
+    "sequenceMinLength": 4,
+    "sequenceLcsShared": 3,
+    "sequenceJaccardShared": 0.6,
+    "fingerprintMaxSameGroup": 4,
+    "fingerprintMaxAll": 5,
+    "familyCooldown": 3,
+    "heroCooldown": 2
+  },
+  "describe": {
+    "hero": {
+      "work-photo-bleed": "A real work photo runs edge to edge; headline and action sit on a calm patch of it.",
+      "photo-stack": "Two or three real photos overlap at different sizes; the headline sits across the stack.",
+      "type-poster": "The headline is the picture: one statement at poster size, nothing else competes.",
+      "signature-object": "The client's own object, drawn or photographed, is the hero and carries the action.",
+      "diagram": "A labelled drawing of the real thing the client works on, with the headline set inside it.",
+      "price-lead": "The price or price range is the first and largest line; the action sits on it.",
+      "proof-lead": "One real result or customer line leads, with its source; the pitch follows it.",
+      "form-lead": "The quote or booking form is the hero, open at first paint, with the promise above it.",
+      "map-lead": "The service area or route is drawn large; the headline names the places it covers.",
+      "texture-field": "A field of the client's real material fills the screen; type sits on a solid panel in it."
+    },
+    "nav": {
+      "top-links-quiet": "Top bar with three small text links and no filled button; the action lives in the hero.",
+      "phone-strip": "A thin top strip holds the number and hours; the name and links sit below it.",
+      "bottom-dock": "Primary links and the action sit in a fixed dock along the bottom edge on phones.",
+      "side-rail": "A narrow vertical rail at the left holds the mark and links on desktop; a dock on phones.",
+      "index-row": "A numbered row of sections, like a table of contents, replaces a menu.",
+      "centered-mark": "The name or mark is centred above one centred row of links.",
+      "menu-sheet": "One word opens a full sheet of links and facts; nothing else is in the bar.",
+      "no-nav": "No navigation on a one-purpose page; only the mark and the action.",
+      "logo-links-button": "Mark left, two or three links, a filled button right. The stock header; generic."
+    },
+    "cta": {
+      "number-as-button": "The phone number itself, set large, is the button; no label or second link.",
+      "signature-action": "The action is built from the signature, such as a tag, slip or stamp that you press.",
+      "inline-form": "One field and one button sit in the hero line; the form is the action.",
+      "split-choice": "Two equal-sized choices side by side, such as 'Call now' and 'Book a time', each with a time cost.",
+      "text-link-arrow": "A text link with an arrow is the only action, set at body size or larger.",
+      "sticky-bar": "A bar fixed to the screen edge holds the action while the visitor scrolls.",
+      "block-button": "One full-width button at the foot of the first screen, thumb height.",
+      "button-or-call": "A filled button with 'or call' and the number beside it. The stock pair; generic."
+    },
+    "body": {
+      "humanist-sans": "Open, calm sans with some stroke modulation, for service sites that read long.",
+      "geometric-sans": "Round bowls and even strokes; friendly and plain at small sizes.",
+      "rounded-sans": "Soft terminals; warm, for family businesses and food.",
+      "neo-grotesque": "Neutral grotesque, the web default; generic unless chosen on purpose.",
+      "system-sans": "The device's own sans at no cost; fast, and the weakest signal of care.",
+      "transitional-serif": "Sturdy text serif with moderate contrast, for trust and long reading.",
+      "oldstyle-serif": "Book serif with calligraphic stress, for craft and heritage.",
+      "slab-text": "Slab serif at text size, workmanlike and sign-like; needs a generous size.",
+      "mono-text": "Monospace body for technical or ledger-like pages; short lines only."
+    },
+    "headingAlign": {
+      "left-ragged": "Headings flush left over ragged text. The default; generic.",
+      "centered": "Headings and short lines centred; for single-purpose pages, never for paragraphs.",
+      "hanging-margin": "Headings sit in a left margin column, body text in the main column.",
+      "offset-indent": "Each heading steps in further from the left than the one before.",
+      "numbered": "Every section heading carries the client's own number or code as a lead-in.",
+      "run-in": "The heading runs into the first line of text as a bold lead-in, with no separate line."
+    },
+    "width": {
+      "narrow-column": "One reading column of about 720px; everything stacks inside it.",
+      "standard-container": "A centred container of 1100 to 1300px. The default; generic.",
+      "full-bleed-bands": "Bands run edge to edge; content widths change from band to band.",
+      "offset-grid": "A wide grid with content pinned to the left and a deliberate empty right.",
+      "mixed-measure": "Narrow text columns beside wide media, each on its own measure."
+    }
+  },
+  "families": [
+    {
+      "id": "trade-lettering",
+      "name": "Trade lettering",
+      "perfTier": "svg",
+      "a11y": "Real text stays in the DOM; the redrawn lettering is decorative and hidden from assistive tech.",
+      "howTo": "Redraw the client's sign or stencil lettering as inline SVG for one headline only; keep the same words as live text beside it and hide the SVG with aria-hidden."
+    },
+    {
+      "id": "material-swatch",
+      "name": "Material swatch",
+      "perfTier": "css",
+      "a11y": "Name every swatch in text; never rely on color alone.",
+      "howTo": "Build chips from real material samples, each a labelled button or list item carrying its price or option; use photographed samples under 20 KB each."
+    },
+    {
+      "id": "measured-rule",
+      "name": "Measured rule",
+      "perfTier": "css",
+      "a11y": "Tick marks are decorative; values are real text.",
+      "howTo": "Draw a ruler or tape scale with a repeating linear-gradient and let list items or timeline stops sit on its ticks, in the client's units."
+    },
+    {
+      "id": "work-order-document",
+      "name": "Work-order document",
+      "perfTier": "css",
+      "a11y": "Keep real table, list or form semantics inside the document look.",
+      "howTo": "Lay out the service list or form as the client's own job ticket or invoice: header strip, ruled lines, a stamp-style total. Use the client's real field order."
+    },
+    {
+      "id": "light-pattern",
+      "name": "Light pattern",
+      "perfTier": "svg",
+      "a11y": "Never flashes; text over it keeps 4.5 to 1 contrast.",
+      "howTo": "Redraw the client's real lighting, beam or glow pattern as a still SVG behind one scene; no animation, no gradient glow."
+    },
+    {
+      "id": "signage",
+      "name": "Signage",
+      "perfTier": "svg",
+      "a11y": "Links stay real links with visible names; arrows are decorative.",
+      "howTo": "Borrow the client's own sign shapes, arrows and wayfinding for navigation or the fact block; use inline SVG and keep labels as text."
+    },
+    {
+      "id": "diagram-overlay",
+      "name": "Diagram overlay",
+      "perfTier": "svg",
+      "a11y": "Labels are text; the drawing is marked decorative.",
+      "howTo": "Draw labelled lines over a photo of the real thing the client works on, with each label as a positioned text node and a plain list beneath for small screens."
+    },
+    {
+      "id": "photo-treatment",
+      "name": "Photo treatment",
+      "perfTier": "css",
+      "a11y": "Each photo keeps its own alt text; the treatment never hides detail.",
+      "howTo": "Apply one crop, frame or duotone to every work photo with CSS only; keep the original files for 4C compare and for print."
+    },
+    {
+      "id": "edge-and-cut",
+      "name": "Edge and cut",
+      "perfTier": "css",
+      "a11y": "Clip paths on decoration only; text sits clear of the cut.",
+      "howTo": "Cut one section edge with clip-path or a mask taken from the client's real part profile; keep padding generous so text never touches the cut."
+    },
+    {
+      "id": "number-system",
+      "name": "Number system",
+      "perfTier": "css",
+      "a11y": "Numbers are text with tabular figures; no counters that animate by default.",
+      "howTo": "Use the client's own numbering (bay numbers, job IDs, sizes) as markers or headings; real numbers only, never invented counts."
+    },
+    {
+      "id": "surface-texture",
+      "name": "Surface texture",
+      "perfTier": "css",
+      "a11y": "Never sit text on texture below contrast; static only.",
+      "howTo": "Lay a paper, steel or board grain behind the page as a static image or SVG noise at opacity 0.08 or less; never behind body text without a solid panel."
+    },
+    {
+      "id": "kinetic-type",
+      "name": "Kinetic type",
+      "perfTier": "css",
+      "a11y": "Honors reduced motion; stops within 5 seconds; a still version always exists.",
+      "howTo": "Move one headline once (a rise, a tracking change or a line reveal) in 400 to 800ms; the final state is the still state and shows at once under reduced motion."
+    },
+    {
+      "id": "transcript-text",
+      "name": "Transcript text",
+      "perfTier": "css",
+      "a11y": "Real quotes only, attributed with a name and a place.",
+      "howTo": "Set a real phone call, text or review as a transcript with speaker labels and times; keep it as text, never an image."
+    },
+    {
+      "id": "map-and-route",
+      "name": "Map and route",
+      "perfTier": "svg",
+      "a11y": "Provide a text list of towns beside the graphic.",
+      "howTo": "Draw the client's real service area or route as a simple SVG diagram; label towns as text and give a plain list for screen readers and small phones."
+    },
+    {
+      "id": "before-after",
+      "name": "Before and after",
+      "perfTier": "css",
+      "a11y": "Keyboard operable; both states described in text.",
+      "howTo": "Show real paired photos with a tab or toggle (or a two-up), same crop and light, captioned with place, job and date."
+    },
+    {
+      "id": "color-event",
+      "name": "Color event",
+      "perfTier": "css",
+      "a11y": "Never color alone; check contrast in both states.",
+      "howTo": "Change the page color once, at a real moment such as the quote form or the emergency number; derive both states from tokens and keep the text pair at 4.5 to 1."
+    }
+  ],
+  "spent": [
+    "spoke-tag-price-list",
+    "key-cut-fact-block",
+    "order-slip-quote-form"
+  ],
+  "tradeGroups": {
+    "vehicle-services": {
+      "trades": [
+        "towing",
+        "auto repair",
+        "body shop",
+        "tire shop",
+        "detailing",
+        "vintage car restoration",
+        "mobile mechanic",
+        "car audio",
+        "windshield repair"
+      ],
+      "schemaTypes": [
+        "AutomotiveBusiness",
+        "AutoRepair",
+        "AutoBodyShop"
+      ]
+    },
+    "home-trades": {
+      "trades": [
+        "electrician",
+        "plumber",
+        "general contractor",
+        "roofer",
+        "painter",
+        "hvac",
+        "flooring",
+        "landscaper",
+        "handyman",
+        "cleaning"
+      ],
+      "schemaTypes": [
+        "HomeAndConstructionBusiness",
+        "GeneralContractor",
+        "Electrician",
+        "Plumber"
+      ]
+    },
+    "locks-and-security": {
+      "trades": [
+        "locksmith",
+        "safe technician",
+        "security installer"
+      ],
+      "schemaTypes": [
+        "Locksmith"
+      ]
+    },
+    "moving-and-hauling": {
+      "trades": [
+        "moving company",
+        "junk removal",
+        "courier",
+        "delivery driver"
+      ],
+      "schemaTypes": [
+        "MovingCompany"
+      ]
+    },
+    "professional-services": {
+      "trades": [
+        "bookkeeper",
+        "accountant",
+        "consultant",
+        "designer",
+        "photographer",
+        "property manager",
+        "insurance broker"
+      ],
+      "schemaTypes": [
+        "ProfessionalService"
+      ]
+    },
+    "retail-and-repair": {
+      "trades": [
+        "bike repair shop",
+        "bike store",
+        "hardware store",
+        "gift shop",
+        "pet supply",
+        "repair counter"
+      ],
+      "schemaTypes": [
+        "BikeStore",
+        "HardwareStore",
+        "GiftShop"
+      ]
+    },
+    "flowers-and-gifts": {
+      "trades": [
+        "florist",
+        "gift basket maker",
+        "event decorator"
+      ],
+      "schemaTypes": [
+        "Florist"
+      ]
+    },
+    "food-and-bakery": {
+      "trades": [
+        "bakery",
+        "coffee shop",
+        "catering",
+        "food stall",
+        "diner"
+      ],
+      "schemaTypes": [
+        "Bakery",
+        "FoodEstablishment"
+      ]
+    },
+    "pet-services": {
+      "trades": [
+        "dog groomer",
+        "mobile dog groomer",
+        "pet groomer",
+        "dog walker",
+        "pet sitter",
+        "dog trainer",
+        "kennel"
+      ],
+      "schemaTypes": []
+    }
+  }
+}

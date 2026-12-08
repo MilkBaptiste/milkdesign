@@ -1,0 +1,133 @@
+/* Cedar Row Bakery (made-up fixture site). Test data for the integration run. */
+
+@layer reset, tokens, base, components, signature, utilities;
+
+@layer tokens {
+  :root {
+    
+    --paper: #faf6ee;
+    --ink: #2a2118;
+    --muted: #5d5144;
+    --line: #d9cfbd;
+    --accent: #2f6b3f;
+    --accent-ink: #ffffff;
+    --focus: #1a4fd6;
+
+    --font-body: system-ui, sans-serif;
+    --font-display: var(--font-body);
+    --step--1: 0.8rem;
+    --step-0: 1rem;
+    --step-1: 1.25rem;
+    --step-2: clamp(1.4rem, 1.2rem + 0.8vw, 1.56rem);
+    --step-3: clamp(1.75rem, 1.4rem + 1.4vw, 1.95rem);
+    --step-4: clamp(2.2rem, 1.7rem + 2vw, 2.44rem);
+    --step-5: clamp(2.75rem, 2rem + 3vw, 3.05rem);
+
+    --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px; --space-5: 24px;
+    --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 96px; --space-10: 128px;
+
+    --radius-s: 4px; --radius-m: 8px; --radius-l: 16px;
+
+    --measure: 68ch; --container: 1240px; --gutter: clamp(16px, 4vw, 64px);
+
+    --t-feedback: 140ms; --t-ui: 200ms; --t-overlay: 260ms; --t-feature: 600ms;
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); --ease-linear: linear;
+  }
+}
+
+@layer reset {
+  *, *::before, *::after { box-sizing: border-box; }
+  * { margin: 0; }
+  img, picture, video, svg { display: block; max-width: 100%; height: auto; }
+  input, button, select, textarea { font: inherit; color: inherit; }
+  [hidden] { display: none !important; }
+}
+
+@layer base {
+  html {
+    color-scheme: light; 
+    scroll-padding-top: var(--header-h, 0);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body {
+    overflow-x: clip;
+    min-block-size: 100%;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: var(--step-0);
+    line-height: 1.6;
+    accent-color: var(--accent);
+    caret-color: var(--accent);
+  }
+  ::selection { background: var(--accent); color: var(--accent-ink); }
+
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; text-wrap: balance; }
+  h1 { font-size: var(--step-5); max-inline-size: 20ch; }
+  h2 { font-size: var(--step-3); max-inline-size: 30ch; }
+  h3 { font-size: var(--step-1); }
+  p { max-inline-size: var(--measure); text-wrap: pretty; }
+  a { color: inherit; text-underline-offset: 0.15em; }
+
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+  input, select, textarea {
+    font-size: max(16px, 1rem);
+    min-block-size: 44px;
+    padding: var(--space-2) var(--space-3);
+    background: var(--paper);
+    border: 1px solid var(--muted);
+    border-radius: var(--radius-s);
+  }
+  button, .button {
+    min-block-size: 44px;
+    padding: var(--space-2) var(--space-5);
+    border: 1px solid transparent;
+    border-radius: var(--radius-s);
+    background: var(--accent);
+    color: var(--accent-ink);
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  .num { font-variant-numeric: tabular-nums; }
+  .sr-only {
+    position: absolute; inline-size: 1px; block-size: 1px; margin: -1px; padding: 0;
+    overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+  }
+  .skip-link {
+    position: absolute; inset-inline-start: var(--space-3); inset-block-start: -4rem; z-index: 100;
+    padding: var(--space-3) var(--space-4); background: var(--ink); color: var(--paper);
+  }
+  .skip-link:focus { inset-block-start: var(--space-3); }
+}
+
+/* Gentler, not zero: motion stays as feedback but gets short and small. */
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-feedback: 60ms; --t-ui: 90ms; --t-overlay: 120ms; --t-feature: 120ms; }
+  html { scroll-behavior: auto; }
+}
+
+@media (forced-colors: active) {
+  button, .button, input, select, textarea { border: 1px solid ButtonText; }
+}
+
+@layer components {
+  .wrap { max-inline-size: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+  header.top { border-block-end: 1px solid var(--line); padding-block: var(--space-4); }
+  header.top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4); }
+  header.top nav { display: flex; flex-wrap: wrap; gap: var(--space-5); }
+  .brand { font-family: var(--font-display); font-size: var(--step-1); text-decoration: none; }
+  .hero { padding-block: var(--space-8); display: grid; gap: var(--space-6); }
+  .hero p.lede { font-size: var(--step-1); }
+  .actions { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; }
+  .button { display: inline-flex; align-items: center; text-decoration: none; }
+  .scene { padding-block: var(--space-8); border-block-start: 1px solid var(--line); display: grid; gap: var(--space-4); }
+  dl.hours { display: grid; grid-template-columns: max-content 1fr; gap: var(--space-2) var(--space-5); }
+  blockquote { max-inline-size: var(--measure); border-inline-start: 4px solid var(--accent); padding-inline-start: var(--space-4); }
+  footer { padding-block: var(--space-7); border-block-start: 1px solid var(--line); color: var(--muted); }
+  a.link-quiet { color: var(--accent); }
+}

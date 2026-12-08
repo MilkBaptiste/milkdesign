@@ -1,0 +1,147 @@
+{
+  "name": "MilkDesign",
+  "skill": "milkdesign",
+  "verb": "milk",
+  "checker": "milkcheck",
+  "version": "1.0.0",
+  "projectDir": ".milkdesign",
+  "homeDir": "~/.milkdesign",
+  "designHuman": "0A_MILKDESIGN.md",
+  "designData": "0B_milkdesign.json",
+  "silenceTag": "milk-off",
+  "chains": {
+    "fast": [
+      "start",
+      "signature",
+      "storyboard"
+    ]
+  },
+  "verbs": {
+    "start": {
+      "say": [
+        "milk start",
+        "new website",
+        "build a site for"
+      ],
+      "loads": [
+        "references/1A_direction.md",
+        "references/1M_page-jobs.md",
+        "templates/2A_milkdesign.template.json",
+        "templates/2B_MILKDESIGN.template.md"
+      ],
+      "gate": "Design files v1"
+    },
+    "signature": {
+      "say": [
+        "milk signature",
+        "find the signature",
+        "make it ours"
+      ],
+      "loads": [
+        "references/1B_signature.md",
+        "references/1Q_skeleton.md"
+      ],
+      "gate": "Signature recorded"
+    },
+    "storyboard": {
+      "say": [
+        "milk storyboard",
+        "storyboard it",
+        "show me the plan"
+      ],
+      "loads": [
+        "references/1H_copy.md",
+        "references/1Q_skeleton.md",
+        "templates/2C_storyboard.template.md"
+      ],
+      "gate": "Stop until approval"
+    },
+    "build": {
+      "say": [
+        "approval phrase",
+        "build scene N"
+      ],
+      "loads": [
+        "references/1O_build-sheet.md",
+        "templates/2E_base.css"
+      ],
+      "gate": "Owner stops per lane"
+    },
+    "check": {
+      "say": [
+        "milk check",
+        "check the site"
+      ],
+      "loads": [],
+      "gate": "MILKCHECK line"
+    },
+    "review": {
+      "say": [
+        "milk review",
+        "critique it"
+      ],
+      "loads": [
+        "references/1P_review.md",
+        "templates/2G_reviewer-brief.md"
+      ],
+      "gate": "Disposition: go, touch up, redo, reshoot"
+    },
+    "redesign": {
+      "say": [
+        "redesign <path>",
+        "rebuild this site"
+      ],
+      "loads": [
+        "references/1A_direction.md",
+        "references/1R_redesign.md",
+        "templates/2A_milkdesign.template.json"
+      ],
+      "gate": "Clean compare"
+    },
+    "tune": {
+      "say": [
+        "milk tune bolder",
+        "milk tune quieter",
+        "milk tune clearer",
+        "milk tune tighter"
+      ],
+      "loads": [
+        "references/1P_review.md"
+      ],
+      "gate": "Before and after shots"
+    },
+    "harden": {
+      "say": [
+        "harden it",
+        "edge cases"
+      ],
+      "loads": [
+        "references/1G_states-forms.md",
+        "references/1J_accessibility.md"
+      ],
+      "gate": "Harden report"
+    },
+    "ready": {
+      "say": [
+        "is it ready",
+        "ship check"
+      ],
+      "loads": [
+        "references/1K_performance.md",
+        "references/1N_two-reader.md",
+        "references/1S_local-search.md",
+        "templates/2D_handoff.template.md",
+        "templates/2H_privacy-outline.template.md",
+        "templates/2I_client-summary.template.md"
+      ],
+      "gate": "Stop until commit phrase"
+    },
+    "learn": {
+      "say": [
+        "milk learn"
+      ],
+      "loads": [],
+      "gate": "House rules updated"
+    }
+  }
+}

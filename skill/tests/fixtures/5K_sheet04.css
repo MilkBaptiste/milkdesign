@@ -1,0 +1,18 @@
+/* sheet 4 */
+@charset "utf-8";
+@import url("base.css");
+@font-face { font-family: "Face4"; src: url(f4.woff2) format("woff2"); font-display: swap; }
+:root { --a: var(--b); --b: var(--c); --c: #192c4; --r: 6px; }
+html { font-size: 100%; }
+a, a:visited { color: var(--a); text-decoration-thickness: .08em; }
+.btn { display: inline-block; padding: .75rem 1.25rem; border: 0; background: linear-gradient(135deg, #fff 0%, rgb(0 0 0 / .1) 100%); transition: all .2s; }
+.btn:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.hero { min-height: 100svh; padding-block: clamp(2rem, 6vw, 5rem); }
+.hero > h1 { font-size: clamp(2rem, 5vw + 1rem, 4rem); line-height: 1.05; }
+.list li + li { margin-top: calc(var(--r) * 2); }
+@layer base { h2 { font-weight: 700; } }
+@container card (min-width: 30rem) { .card { display: flex; } }
+@keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+@media (prefers-reduced-motion: no-preference) { .fade { animation: fade .4s both; } }
+[data-state="open"], input[type=text i] { border-color: hsl(200 40% 40%); }
+.bg { background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>") center/cover; }

@@ -1,0 +1,7 @@
+{
+  "owner": 1,
+  "screens": [[1440, 900], [390, 844]],
+  "phrases": { "approve": "approved", "next": "approved, next scene", "commit": "commit" },
+  "defaults": { "locale": "en", "regions": [], "casl": false, "lane": "auto" },
+  "house": { "dashes": "suggestion" }
+}

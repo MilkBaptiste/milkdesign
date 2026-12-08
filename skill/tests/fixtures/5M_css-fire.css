@@ -1,0 +1,14 @@
+:root { --paper: #111418; --ink: #eeeeee; }
+body { background: var(--paper); color: var(--ink); font-size: 14px; line-height: 1.1; }
+.wide { width: 100vw; }
+.tall { height: 100vh; }
+.tiny { font-size: 10px; }
+.field { field-sizing: content; }
+.lead { color: oklch(0.6 0.1 200); }
+.container { container-type: inline-size; }
+p { line-height: 1.2; }
+.c1 { color: #101010; } .c2 { color: #202020; } .c3 { color: #303030; } .c4 { color: #404040; }
+.c5 { color: #505050; } .c6 { color: #606060; } .c7 { color: #707070; } .c8 { color: #808080; }
+.c9 { color: #909090; } .c10 { color: #a0a0a0; } .c11 { color: #b0b0b0; } .c12 { color: #c0c0c0; }
+.c13 { color: #d0d0d0; }
+.sd { animation-timeline: scroll(); }

@@ -1,0 +1,6 @@
+:root { --ink: #1a3b2c; --paper: #fbf7ef; --accent: #c2410c; }
+body { color: #1a3b2d; background: var(--paper); font-family: "Alegreya", Georgia, serif; font-size: 1rem; }
+h1 { font-family: "Alegreya Sans", sans-serif; font-size: 2.5rem; margin: 0 0 24px; color: #1b3c2d; }
+p { margin: 0 0 16px; padding: 8px 16px; font-size: 1rem; }
+.card { padding: 24px; gap: 8px; border-radius: 6px; box-shadow: 0 1px 2px rgba(0,0,0,.2); border: 1px solid #c2410d; }
+.btn { padding: 16px 32px; border-radius: 6px; background: #c2410c; font-size: 1.125rem; }

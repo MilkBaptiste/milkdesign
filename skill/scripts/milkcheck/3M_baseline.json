@@ -1,0 +1,441 @@
+{
+  "checked": "2026-11-29",
+  "source": "web-features package 3.48.0 (public Baseline data), read on 2026-11-29. since is the date the feature became newly available in all major browsers. widelySince is the date it became widely available. Limited features have since null. detect.values entries are written property:value, or a bare unit or keyword for value matches.",
+  "features": [
+    {
+      "id": "container-size-queries",
+      "name": "Container size queries",
+      "status": "widely",
+      "since": "2023-02-14",
+      "widelySince": "2025-08-14",
+      "baselineIds": [
+        "container-queries"
+      ],
+      "detect": {
+        "props": [
+          "container-type",
+          "container-name",
+          "container"
+        ],
+        "values": [],
+        "atrules": [
+          "container"
+        ],
+        "selectors": [],
+        "functions": []
+      },
+      "guard": "@supports (container-type: inline-size)",
+      "needsGuard": true,
+      "fallback": "Single column first, then widen with a media query.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "has-selector",
+      "name": ":has()",
+      "status": "widely",
+      "since": "2023-12-19",
+      "widelySince": "2026-06-19",
+      "baselineIds": [
+        "has"
+      ],
+      "detect": {
+        "props": [],
+        "values": [],
+        "atrules": [],
+        "selectors": [
+          ":has("
+        ],
+        "functions": []
+      },
+      "guard": "@supports selector(:has(a))",
+      "needsGuard": true,
+      "fallback": "Add a class from the markup or a tiny script.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "subgrid",
+      "name": "Subgrid",
+      "status": "widely",
+      "since": "2023-09-15",
+      "widelySince": "2026-03-15",
+      "baselineIds": [
+        "subgrid"
+      ],
+      "detect": {
+        "props": [],
+        "values": [
+          "grid-template-columns:subgrid",
+          "grid-template-rows:subgrid"
+        ],
+        "atrules": [],
+        "selectors": [],
+        "functions": []
+      },
+      "guard": "@supports (grid-template-columns: subgrid)",
+      "needsGuard": true,
+      "fallback": "A plain grid with fixed row heights.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "nesting",
+      "name": "CSS nesting",
+      "status": "widely",
+      "since": "2023-12-11",
+      "widelySince": "2026-06-11",
+      "baselineIds": [
+        "nesting"
+      ],
+      "detect": {
+        "props": [],
+        "values": [],
+        "atrules": [],
+        "selectors": [
+          "&"
+        ],
+        "functions": []
+      },
+      "guard": "@supports selector(&)",
+      "needsGuard": true,
+      "fallback": "Write the flat selector. Keep nesting 2 levels deep at most.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "text-wrap-balance",
+      "name": "text-wrap: balance",
+      "status": "widely",
+      "since": "2024-05-13",
+      "widelySince": "2026-11-13",
+      "baselineIds": [
+        "text-wrap-balance"
+      ],
+      "detect": {
+        "props": [],
+        "values": [
+          "text-wrap:balance"
+        ],
+        "atrules": [],
+        "selectors": [],
+        "functions": []
+      },
+      "guard": "@supports (text-wrap: balance)",
+      "needsGuard": false,
+      "fallback": "None needed. Lines break the old way.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "text-wrap-pretty",
+      "name": "text-wrap: pretty",
+      "status": "limited",
+      "since": null,
+      "baselineIds": [
+        "text-wrap-pretty"
+      ],
+      "detect": {
+        "props": [],
+        "values": [
+          "text-wrap:pretty"
+        ],
+        "atrules": [],
+        "selectors": [],
+        "functions": []
+      },
+      "guard": "@supports (text-wrap: pretty)",
+      "needsGuard": false,
+      "fallback": "None needed. Harmless when unsupported.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "oklch-color-mix",
+      "name": "oklch() and color-mix()",
+      "status": "widely",
+      "since": "2023-05-09",
+      "widelySince": "2025-11-09",
+      "baselineIds": [
+        "oklab",
+        "color-mix"
+      ],
+      "detect": {
+        "props": [],
+        "values": [],
+        "atrules": [],
+        "selectors": [],
+        "functions": [
+          "oklch",
+          "oklab",
+          "color-mix"
+        ]
+      },
+      "guard": "@supports (color: oklch(0.5 0.1 100))",
+      "needsGuard": true,
+      "fallback": "Declare a hex value first, then the oklch value on the next line.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "light-dark",
+      "name": "light-dark()",
+      "status": "widely",
+      "since": "2024-05-13",
+      "widelySince": "2026-11-13",
+      "baselineIds": [
+        "light-dark"
+      ],
+      "detect": {
+        "props": [],
+        "values": [],
+        "atrules": [],
+        "selectors": [],
+        "functions": [
+          "light-dark"
+        ]
+      },
+      "guard": "@supports (color: light-dark(white, black))",
+      "needsGuard": true,
+      "fallback": "Set the light value, then override in a prefers-color-scheme dark block.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "viewport-unit-variants",
+      "name": "svh and dvh units",
+      "status": "widely",
+      "since": "2022-12-05",
+      "widelySince": "2025-06-05",
+      "baselineIds": [
+        "viewport-unit-variants"
+      ],
+      "detect": {
+        "props": [],
+        "values": [
+          "svh",
+          "dvh",
+          "lvh"
+        ],
+        "atrules": [],
+        "selectors": [],
+        "functions": []
+      },
+      "guard": "@supports (height: 100svh)",
+      "needsGuard": true,
+      "fallback": "height: 100vh; then height: 100svh; on the next line.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "user-invalid",
+      "name": ":user-invalid",
+      "status": "widely",
+      "since": "2023-11-02",
+      "widelySince": "2026-05-02",
+      "baselineIds": [
+        "user-pseudos"
+      ],
+      "detect": {
+        "props": [],
+        "values": [],
+        "atrules": [],
+        "selectors": [
+          ":user-invalid",
+          ":user-valid"
+        ],
+        "functions": []
+      },
+      "guard": "@supports selector(:user-invalid)",
+      "needsGuard": true,
+      "fallback": "Validate on blur in a small script and set aria-invalid.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "field-sizing",
+      "name": "field-sizing: content",
+      "status": "newly",
+      "since": "2026-06-16",
+      "baselineIds": [
+        "field-sizing"
+      ],
+      "detect": {
+        "props": [
+          "field-sizing"
+        ],
+        "values": [],
+        "atrules": [],
+        "selectors": [],
+        "functions": []
+      },
+      "guard": "@supports (field-sizing: content)",
+      "needsGuard": false,
+      "fallback": "A fixed-height text area with scroll. Harmless.",
+      "ref": "1L_modern-css.md#feature-table",
+      "verified": false,
+      "verifyNote": "Status and date came from memory; confirm against the Baseline feed before relying on them."
+    },
+    {
+      "id": "view-transitions",
+      "name": "Same-document view transitions",
+      "status": "newly",
+      "since": "2025-10-14",
+      "baselineIds": [
+        "view-transitions"
+      ],
+      "detect": {
+        "props": [
+          "view-transition-name",
+          "view-transition-class"
+        ],
+        "values": [],
+        "atrules": [
+          "view-transition"
+        ],
+        "selectors": [
+          "::view-transition",
+          "::view-transition-group",
+          "::view-transition-old",
+          "::view-transition-new"
+        ],
+        "functions": []
+      },
+      "guard": "if (document.startViewTransition)",
+      "needsGuard": false,
+      "fallback": "Skip the transition and change the state at once.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "scroll-driven-animations",
+      "name": "Scroll-driven animations",
+      "status": "newly",
+      "since": "2026-10-27",
+      "baselineIds": [
+        "scroll-driven-animations"
+      ],
+      "detect": {
+        "props": [
+          "animation-timeline",
+          "animation-range",
+          "scroll-timeline",
+          "view-timeline"
+        ],
+        "values": [],
+        "atrules": [],
+        "selectors": [],
+        "functions": [
+          "scroll",
+          "view"
+        ]
+      },
+      "guard": "@supports (animation-timeline: scroll())",
+      "needsGuard": true,
+      "fallback": "Show the final state with no motion. Content stays visible at rest.",
+      "ref": "1L_modern-css.md#feature-table",
+      "verified": false,
+      "verifyNote": "Status and date came from memory; confirm against the Baseline feed before relying on them."
+    },
+    {
+      "id": "popover",
+      "name": "Popover",
+      "status": "newly",
+      "since": "2025-01-27",
+      "baselineIds": [
+        "popover"
+      ],
+      "detect": {
+        "props": [],
+        "values": [],
+        "atrules": [],
+        "selectors": [
+          ":popover-open",
+          "[popover]"
+        ],
+        "functions": []
+      },
+      "guard": "@supports selector(:popover-open)",
+      "needsGuard": true,
+      "fallback": "A details element, or a dialog opened by a script.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "starting-style",
+      "name": "@starting-style",
+      "status": "newly",
+      "since": "2024-08-06",
+      "baselineIds": [
+        "starting-style"
+      ],
+      "detect": {
+        "props": [],
+        "values": [],
+        "atrules": [
+          "starting-style"
+        ],
+        "selectors": [],
+        "functions": []
+      },
+      "guard": "@supports at-rule(@starting-style)",
+      "needsGuard": false,
+      "fallback": "It appears with no entrance. Harmless.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "font-size-adjust",
+      "name": "font-size-adjust",
+      "status": "newly",
+      "since": "2024-07-25",
+      "baselineIds": [
+        "font-size-adjust"
+      ],
+      "detect": {
+        "props": [
+          "font-size-adjust"
+        ],
+        "values": [],
+        "atrules": [],
+        "selectors": [],
+        "functions": []
+      },
+      "guard": "@supports (font-size-adjust: 0.5)",
+      "needsGuard": false,
+      "fallback": "size-adjust in the @font-face fallback.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "scrollbar-color",
+      "name": "scrollbar-color",
+      "status": "newly",
+      "since": "2025-12-12",
+      "baselineIds": [
+        "scrollbar-color"
+      ],
+      "detect": {
+        "props": [
+          "scrollbar-color"
+        ],
+        "values": [],
+        "atrules": [],
+        "selectors": [],
+        "functions": []
+      },
+      "guard": "@supports (scrollbar-color: auto)",
+      "needsGuard": false,
+      "fallback": "Default scrollbars. Harmless.",
+      "ref": "1L_modern-css.md#feature-table"
+    },
+    {
+      "id": "interpolate-size",
+      "name": "interpolate-size",
+      "status": "limited",
+      "since": null,
+      "baselineIds": [
+        "interpolate-size"
+      ],
+      "detect": {
+        "props": [
+          "interpolate-size"
+        ],
+        "values": [],
+        "atrules": [],
+        "selectors": [],
+        "functions": []
+      },
+      "guard": "@supports (interpolate-size: allow-keywords)",
+      "needsGuard": false,
+      "fallback": "Animate grid-template-rows from 0fr to 1fr.",
+      "ref": "1L_modern-css.md#feature-table"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "milkdesign": 1,
+  "project": {
+    "name": "Cedar Row Bakery",
+    "slug": "cedar-row",
+    "url": "https://example.ca",
+    "schemaType": "Bakery",
+    "summary": "Internal note that must never print.",
+    "fixture": true
+  },
+  "job": {
+    "primary": "visit"
+  },
+  "facts": [
+    {
+      "id": "name",
+      "value": "Cedar Row Bakery",
+      "show": true
+    },
+    {
+      "id": "phone",
+      "value": "+1 250 555 0142",
+      "show": true
+    },
+    {
+      "id": "email",
+      "value": "hello@example.ca",
+      "show": true
+    },
+    {
+      "id": "hours",
+      "value": "Tue to Sun, 7 am to 2 pm",
+      "show": true,
+      "schema": {
+        "openingHours": "Tu-Su 07:00-14:00"
+      }
+    },
+    {
+      "id": "area",
+      "value": "Cedar Row and nearby streets",
+      "show": true
+    },
+    {
+      "id": "address",
+      "value": "SECRET 1 Hidden Lane",
+      "show": false
+    },
+    {
+      "id": "licence",
+      "value": "Food premises 12345",
+      "show": true
+    }
+  ],
+  "twoReader": {
+    "llms": true,
+    "summaryLink": "Site summary",
+    "description": "Sourdough and morning pastries in a made-up town."
+  }
+}

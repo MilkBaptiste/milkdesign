@@ -1,0 +1,66 @@
+{
+  "axes": {
+    "paper": ["light-cool", "light-warm", "dark-neutral"],
+    "display": ["humanist-sans", "slab-serif", "mono"],
+    "body": ["humanist-sans", "slab-text", "mono-text", "neo-grotesque", "system-sans"],
+    "accent": ["warm-red", "green", "blue"],
+    "hero": ["work-photo-bleed", "type-poster", "price-lead", "map-lead"],
+    "nav": ["top-links-quiet", "bottom-dock", "side-rail", "logo-links-button"],
+    "cta": ["number-as-button", "sticky-bar", "block-button", "button-or-call"],
+    "headingAlign": ["left-ragged", "centered", "hanging-margin", "numbered"],
+    "width": ["narrow-column", "standard-container", "offset-grid"],
+    "rhythm": ["steady", "alternating", "crescendo"],
+    "close": ["big-action", "map-close", "quiet-footer"],
+    "sequence": ["lead-and-list", "gallery-run", "fact-table", "process-line", "comparison", "real-quote", "price-set", "big-line", "map-and-towns", "strip"]
+  },
+  "axisClass": {
+    "paint": ["paper", "display", "body", "accent"],
+    "skeleton": ["hero", "nav", "cta", "headingAlign", "width", "rhythm", "close", "sequence"]
+  },
+  "generic": {
+    "hero": ["split-even", "fact-sheet"],
+    "nav": ["logo-links-button"],
+    "cta": ["button-or-call"],
+    "body": ["neo-grotesque", "system-sans"],
+    "headingAlign": ["left-ragged"],
+    "width": ["standard-container"],
+    "rhythm": ["alternating"],
+    "close": ["big-action"]
+  },
+  "limits": {
+    "maxSharedAll": 5,
+    "maxSharedSkeleton": 3,
+    "maxSharedSkeletonSameGroup": 2,
+    "mustDifferSameGroup": ["hero", "nav", "cta"],
+    "maxGeneric": 2,
+    "sequenceMinLength": 4,
+    "sequenceLcsShared": 3,
+    "sequenceJaccardShared": 0.6,
+    "fingerprintMaxSameGroup": 4,
+    "fingerprintMaxAll": 5
+  },
+  "describe": {
+    "hero": {
+      "work-photo-bleed": "A real photo of the work runs edge to edge with the headline over it.",
+      "type-poster": "Big type fills the first screen and the action sits in it.",
+      "price-lead": "The price or a price range is the first thing read.",
+      "map-lead": "A drawn or real map of the service area is the hero."
+    },
+    "nav": {
+      "top-links-quiet": "A thin row of plain text links across the top.",
+      "bottom-dock": "The links sit in a bar at the bottom of the phone screen.",
+      "side-rail": "A narrow rail down the left edge holds the links.",
+      "logo-links-button": "Logo, a few links and a button at the end (the stock header)."
+    }
+  },
+  "families": [
+    { "id": "work-order-document", "name": "Work order", "perfTier": "css", "a11y": "ok", "howTo": "demo" },
+    { "id": "ledger-board", "name": "Ledger board", "perfTier": "css", "a11y": "ok", "howTo": "demo" }
+  ],
+  "spent": ["spent-demo-one", "Spent Demo Two"],
+  "tradeGroups": {
+    "auto": { "trades": ["bike-repair", "towing"], "schemaTypes": ["AutoRepair", "BikeStore", "LocalBusiness"] },
+    "food": { "trades": ["bakery", "florist"], "schemaTypes": ["Bakery", "Florist", "Store"] },
+    "pet-services": { "trades": ["dog groomer", "mobile dog groomer", "pet groomer", "dog walker", "pet sitter", "dog trainer", "kennel"], "schemaTypes": ["PetStore", "LocalBusiness"] }
+  }
+}

@@ -1,0 +1,14 @@
+.card {
+  color: #333;
+  & .title { font-size: 1.25rem; }
+  &:hover { color: #000; }
+  .dark & { color: #eee; }
+  > p { margin: 0; }
+  @media (min-width: 600px) {
+    padding: 2rem;
+    & .title { font-size: 1.5rem; }
+  }
+}
+@supports (color: oklch(0 0 0)) {
+  .tag { color: oklch(60% 0.2 30); }
+}

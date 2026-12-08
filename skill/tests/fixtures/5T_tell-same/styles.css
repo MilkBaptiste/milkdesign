@@ -1,0 +1,3 @@
+/* base-placeholder: every value here is a stand-in. Replace all of them. */
+:root { --paper: #8c8c8c; --ink: #000000; --muted: #262626; --line: #5c5c5c; --accent: #6b6b6b; --accent-ink: #ffffff; }
+body { background: var(--paper); color: var(--ink); font-family: system-ui, sans-serif; }

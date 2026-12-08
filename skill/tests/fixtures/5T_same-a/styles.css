@@ -1,0 +1,4 @@
+:root { --container: 1180px; --font-body: Inter, sans-serif; }
+body { font-family: var(--font-body); }
+.wrap { max-width: var(--container); margin: 0 auto; }
+h2 { text-align: left; }

@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+.milkdesign/
+*.log
+*.bak*
+Thumbs.db
+.DS_Store
+.weekly.log
+.pending-publish

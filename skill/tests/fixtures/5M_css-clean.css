@@ -1,0 +1,12 @@
+:root { --paper: #111418; --ink: #eeeeee; }
+body { background: var(--paper); color: var(--ink); font-size: 1rem; line-height: 1.5; }
+.wide { width: 100%; }
+.tall { height: 100vh; height: 100dvh; }
+.small { font-size: 0.875rem; }
+sup { font-size: 10px; }
+.lead { color: #c00; color: oklch(0.6 0.1 200); }
+.field { height: 6rem; }
+@supports (field-sizing: content) { .field { field-sizing: content; } }
+p { line-height: 1.6; }
+@supports (container-type: inline-size) { .container { container-type: inline-size; } }
+@supports (animation-timeline: scroll()) { .sd { animation-timeline: scroll(); } }

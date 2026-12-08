@@ -1,0 +1,8 @@
+{
+  "milkdesign": 1,
+  "project": { "name": "Cedar Row Bakery", "slug": "cedar-row", "url": "https://example.ca", "fixture": true },
+  "redirects": [
+    { "from": "/services.html", "to": "/what-we-do/" },
+    { "from": "/gallery.html", "to": "/about/" }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "milkdesign": 1,
+  "project": {
+    "name": "Cedar Row Bakery",
+    "slug": "cedar-row",
+    "url": "https://example.ca",
+    "kind": "local-trade",
+    "trade": "food",
+    "schemaType": "Bakery",
+    "locale": "en-CA",
+    "languages": ["en"],
+    "summary": "Internal note: sourdough and morning pastries in a made-up town. Never printed.",
+    "stage": "build",
+    "fixture": false,
+    "publishDir": "site"
+  },
+  "lane": "fast",
+  "job": {
+    "primary": "visit",
+    "action": "#find-us",
+    "form": null,
+    "secondary": ["call"],
+    "audience": "Neighbours and commuters",
+    "scene": "Phone, early morning, walking past"
+  },
+  "facts": [
+    { "id": "name", "value": "Cedar Row Bakery", "show": true, "source": "owner" },
+    { "id": "phone", "value": "+1 250 555 0142", "show": true, "source": "owner" },
+    { "id": "phone-after-hours", "value": "+1 250 555 0177", "show": true, "source": "owner" },
+    { "id": "email", "value": "hello@example.ca", "show": true, "source": "owner" },
+    { "id": "email-accounts", "value": "accounts@example.ca", "show": true, "source": "owner" },
+    { "id": "address", "value": "12 Cedar Row", "show": true, "source": "owner" },
+    { "id": "hours", "value": "Tue to Sun, 7 am to 2 pm", "show": true, "source": "owner",
+      "schema": { "openingHours": "Tu-Su 07:00-14:00" } }
+  ],
+  "proof": [
+    { "id": "review-sam", "kind": "review", "value": "Sam K., review, Oct 2026", "source": "owner email", "permission": true },
+    { "id": "owner-promise", "kind": "statement", "value": "Sold the day it is baked.", "source": "owner", "permission": true }
+  ],
+  "strategy": { "color": "led", "mode": "light", "density": "standard", "motion": "minimal" },
+  "direction": {
+    "scene": "Phone, 7 am, on the pavement outside, one hand, hungry",
+    "thesis": "A bakery site that tells a passer-by what is out of the oven right now, and feels floury and quick.",
+    "refuse": ["stock croissant photo", "cream paper with a clay button", "three icon cards"],
+    "competitors": ["Example Loaf Co", "Sample Street Bakes"],
+    "genericGuess": {
+      "paper": "light-warm", "display": "transitional-serif", "body": "neo-grotesque", "accent": "orange-amber",
+      "hero": "split-even", "nav": "logo-links-button", "cta": "button-or-call", "headingAlign": "left-ragged",
+      "width": "standard-container", "rhythm": "alternating", "close": "big-action",
+      "sequence": ["lead-and-list", "gallery-run", "real-quote", "form-panel"]
+    },
+    "guessMatches": 0
+  },
+  "signature": {
+    "family": "<choose from 4B families, or a new id>",
+    "id": "chalk-board-menu",
+    "name": "Flour-dusted order board",
+    "description": "The chalk order board in the shop window becomes the menu and price list.",
+    "evidence": [
+      { "what": "Photo of the window chalk board", "path": "intake/board.jpg" },
+      { "what": "Owner: 'we sell out by noon'", "note": "phone call, 3 Nov" }
+    ],
+    "candidates": [
+      { "name": "Flour-dusted order board", "evidence": ["intake/board.jpg"],
+        "scores": { "ownable": 2, "buildable": 2, "speed": 2, "a11y": 2, "job": 2 }, "total": 10 },
+      { "name": "Bread stamp divider", "evidence": ["intake/stamp.jpg"],
+        "scores": { "ownable": 1, "buildable": 2, "speed": 2, "a11y": 2, "job": 0 }, "total": 7 }
+    ],
+    "pick": "Flour-dusted order board",
+    "reshapes": "service-list",
+    "firstScreen": "The hero is the board itself: today's bakes as chalked rows with prices; row one holds the Find us action.",
+    "replaces": "the three-card product row",
+    "echoes": ["list-marker", "selection-color"],
+    "perfTier": "css",
+    "bytes": 0,
+    "still": "The board is static text on a dark panel; nothing moves."
+  },
+  "axes": {
+    "paper": "<choose from 4B axes.paper>",
+    "display": "<choose from 4B axes.display>",
+    "body": "<choose from 4B axes.body>",
+    "accent": "<choose from 4B axes.accent>",
+    "hero": "<choose from 4B axes.hero>",
+    "nav": "<choose from 4B axes.nav>",
+    "cta": "<choose from 4B axes.cta>",
+    "headingAlign": "<choose from 4B axes.headingAlign>",
+    "width": "<choose from 4B axes.width>",
+    "rhythm": "<choose from 4B axes.rhythm>",
+    "close": "<choose from 4B axes.close>",
+    "sequence": ["<choose>"]
+  },
+  "tokens": {},
+  "support": { "baseline": "widely", "allow": [] },
+  "budgets": {
+    "pageKb": 1500, "jsKb": 200, "cssKb": 100, "fontFiles": 4, "fontKb": 250,
+    "heroImageKb": 200, "imageKb": 150, "videoKb": 2500,
+    "targets": { "lcpMs": 2500, "inpMs": 200, "cls": 0.1, "note": "measured after launch" }
+  },
+  "twoReader": {
+    "llms": true, "jsonld": true, "summaryLink": "Site summary", "webmcp": "off", "robots": "default",
+    "description": "Cedar Row Bakery sells sourdough and morning pastries on Cedar Row. Open Tuesday to Sunday.",
+    "noindex": ["/thanks/"]
+  },
+  "compliance": { "wcag": "2.2-AA", "regions": ["BC"], "casl": true, "privacyUrl": "/privacy" },
+  "images": [
+    { "file": "img/hero.avif", "source": "client photo", "license": "owned", "metadataStripped": true }
+  ],
+  "redirects": [ { "from": "/menu.php", "to": "/menu/" } ],
+  "quiet": [ { "rule": "tell-eyebrow", "where": "index.html", "reason": "Shop sign uses tracked caps" } ],
+  "approvals": [ { "step": "storyboard", "date": "2026-11-29", "phrase": "owner approval phrase" } ]
+}

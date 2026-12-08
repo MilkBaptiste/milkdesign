@@ -1,0 +1,18 @@
+{
+  "milkdesign": 1,
+  "project": { "name": "Test Shop", "slug": "test-shop", "kind": "local-trade", "trade": "bike-repair", "schemaType": "BikeStore" },
+  "lane": "fast",
+  "job": { "primary": "call" },
+  "facts": [
+    { "id": "name", "value": "Test Shop", "show": true },
+    { "id": "phone", "value": "+1 250 555 0142", "show": true },
+    { "id": "address", "value": "Not for print", "show": false }
+  ],
+  "signature": { "family": "ledger-board", "id": "tag-rack", "name": "Tag rack", "firstScreen": "The repair tag rack is the hero." },
+  "axes": {
+    "paper": "light-warm", "display": "slab-serif", "body": "humanist-sans", "accent": "green",
+    "hero": "work-photo-bleed", "nav": "top-links-quiet", "cta": "number-as-button", "headingAlign": "hanging-margin",
+    "width": "narrow-column", "rhythm": "steady", "close": "map-close",
+    "sequence": ["lead-and-list", "gallery-run", "fact-table", "process-line"]
+  }
+}

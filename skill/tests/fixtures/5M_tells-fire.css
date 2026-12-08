@@ -1,0 +1,15 @@
+body { font-family: Inter, system-ui, sans-serif; background: #fff; color: #222; }
+h1, h2, h3 { font-family: "Space Grotesk", sans-serif; }
+.kicker { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.8rem; }
+.hero { background: radial-gradient(circle at 50% 0%, #7c3aed, transparent); }
+.grad { background: linear-gradient(90deg, #8b5cf6, #3b82f6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.card { border: 1px solid #ddd; border-radius: 8px; padding: 16px; }
+.stripe { border-left: 4px solid #e11d48; border-radius: 6px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: #2a2; animation: pulse 2s infinite; }
+@keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.3; } 100% { opacity: 1; } }
+.btn { box-shadow: 0 0 24px #6366f1; }
+.g1 { backdrop-filter: blur(8px); }
+.g2 { backdrop-filter: blur(8px); }
+.g3 { backdrop-filter: blur(8px); }
+.a1 { color: #6366f1; }
+.a2 { color: #4f46e5; }
